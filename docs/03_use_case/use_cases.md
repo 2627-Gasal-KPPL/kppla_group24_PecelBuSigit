@@ -1,7 +1,5 @@
 # Use Cases: PecelBuSigit
 
-![Use case diagram](kppla_group24_PecelBuSigit/docs/03_use_case/use_case_diagram.png)
-
 ## UC01: Lihat Menu
 - **Actor:** Customer
 - **Requirement:** R1, R6
