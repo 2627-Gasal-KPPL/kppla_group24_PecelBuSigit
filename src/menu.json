@@ -1,0 +1,15 @@
+[
+  {"id": 1, "name": "Nasi Pecel", "price": 10000},
+  {"id": 2, "name": "Nasi Tumpang", "price": 10000},
+  {"id": 3, "name": "Telur Dadar", "price": 4000},
+  {"id": 4, "name": "Telur Ceplok", "price": 4000},
+  {"id": 5, "name": "Tempe Goreng", "price": 2000},
+  {"id": 6, "name": "Tahu Goreng", "price": 2000},
+  {"id": 7, "name": "Mendol Tempe", "price": 3000},
+  {"id": 8, "name": "Rempeyek Kacang", "price": 3000},
+  {"id": 9, "name": "Ayam Goreng", "price": 8000},
+  {"id": 10, "name": "Es Teh Manis", "price": 4000},
+  {"id": 11, "name": "Teh Hangat", "price": 3000},
+  {"id": 12, "name": "Es Jeruk", "price": 5000},
+  {"id": 13, "name": "Air Mineral", "price": 3000}
+]
