@@ -55,8 +55,11 @@
 - **Main steps:**
   1. Customer mengetik perintah `remove`
   2. Aplikasi menampilkan isi keranjang lalu menampilkan arahan `"Masukkan nomor item: "`
-  3. Customer memasukkan nomor item yang ingin dihapus
-  4. Aplikasi menghapus item tersebut dari keranjang dan menampilkan pesan konfirmasi
+  3. Customer memasukkan nomor item yang ingin dikurangi atau dihapus
+  4. Aplikasi menampilkan arahan `"Masukkan jumlah yang ingin dihapus: "`
+  5. Customer memasukkan jumlah yang ingin dihapus
+  6. Aplikasi mengurangi jumlah item tersebut di keranjang (atau menghapus item sepenuhnya jika jumlah yang dihapus sama dengan jumlah pesanan saat ini) dan menampilkan pesan konfirmasi
+- **Wrong input:**
 - **Wrong input:**
   - Keranjang masih kosong: aplikasi menampilkan `"Keranjang masih kosong"`
   - Nomor item bukan angka atau tidak ditemukan: aplikasi menampilkan `"Item tidak ditemukan di keranjang"`
