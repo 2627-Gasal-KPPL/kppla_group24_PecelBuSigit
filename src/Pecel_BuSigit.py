@@ -193,8 +193,22 @@ def remove_from_cart(cart):
     if item_index is None:
         return
 
-    removed_item = cart.pop(item_index)
-    print(f"{removed_item['name']} berhasil dihapus dari keranjang")
+    target_item = cart[item_index]
+    current_quantity = target_item["qty"]
+    raw_remove_quantity = input("Masukkan jumlah yang ingin dihapus: ")
+    remove_quantity = parse_positive_int(raw_remove_quantity)
+    if remove_quantity is None or remove_quantity > current_quantity:
+        print(f"Jumlah harus berupa angka antara 1 sampai {current_quantity}")
+        return
+
+    if remove_quantity == current_quantity:
+        removed_item = cart.pop(item_index)
+        print(f"{removed_item['name']} berhasil dihapus dari keranjang")
+    else:
+        target_item["qty"] -= remove_quantity
+        print(
+            f"{remove_quantity}x {target_item['name']} berhasil dihapus dari keranjang (sisa {target_item['qty']})"
+        )
 
 
 def clear_cart(cart):
