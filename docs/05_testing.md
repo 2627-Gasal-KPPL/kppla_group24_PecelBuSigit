@@ -1,7 +1,7 @@
 # Testing: PecelBuSigit
 
 ## Test Cases (Run 1)
-| ID | Req | Input | Expected | Actual | Result |
+| ID | Req | Input | Output Diharapkan | Output Aktual | Hasil |
 | --- | --- | --- | --- | --- | --- |
 | T01 | R1, R6 | `menu` (kondisi normal) | Menampilkan daftar menu (1–13) beserta harga | `Data menu tidak tersedia` (file `data/menu.json` belum tersedia) | Fail |
 | T02 | R6 | `menu` (file `data/menu.json` tidak ada) | `Data menu tidak tersedia` tanpa aplikasi crash | `Data menu tidak tersedia` | Pass |
