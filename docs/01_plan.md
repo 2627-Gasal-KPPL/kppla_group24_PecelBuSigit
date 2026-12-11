@@ -15,8 +15,8 @@ Saat jam istirahat atau pergantian kuliah, antrean di kantin kampus sering padat
 ## Schedule
 | Day | Step / Iteration | What to Do | Output |
 | --- | --- | --- | --- |
-| 1–2 | Plan | Menentukan ruang lingkup PecelBuSigit, menerima undangan repo GitHub, menyusun rencana kerja, dan push struktur folder awal | `docs/01_plan.md`, struktur repo |
-| 3–6 | Sprint 1 (Req → Design → Code → Test) | Menyiapkan kebutuhan awal, use case, desain awal, mengimplementasikan fitur inti (minimal 4 fitur/use case), dan menguji hasilnya | `02_requirements.md`, `03_use_case/`, `04_design.md`, kode awal, `05_testing.md` |
-| 7–11 | Sprint 2 (Req → Design → Code → Test) | Menambah/mengurangi/menyempurnakan fitur & validasi input berdasarkan evaluasi sprint 1, memperbarui dokumen terkait, dan menguji ulang | Pembaruan `docs/`, `src/...`, `05_testing.md`, `README.md` |
-| 12–13 | Test & Bug Fixing | Pengujian menyeluruh (termasuk input salah & edge case), mencatat hasil aktual, memperbaiki bug tersisa, dan re-test | `docs/05_testing.md` (hasil final) |
+| 6-8 | Plan | Menentukan ruang lingkup PecelBuSigit, menerima undangan repo GitHub, menyusun rencana kerja, dan push struktur folder awal | `docs/01_plan.md`, struktur repo |
+| 9-12 | Sprint 1 (Req → Design → Code → Test) | Menyiapkan kebutuhan awal, use case, desain awal, mengimplementasikan fitur inti (minimal 4 fitur/use case), dan menguji hasilnya | `02_requirements.md`, `03_use_case/`, `04_design.md`, kode awal, `05_testing.md` |
+| 13 | Sprint 2 (Req → Design → Code → Test) | Menambah/mengurangi/menyempurnakan fitur & validasi input berdasarkan evaluasi sprint 1, memperbarui dokumen terkait, dan menguji ulang | Pembaruan `docs/`, `src/...`, `05_testing.md`, `README.md` |
+| 14 | Test & Bug Fixing | Pengujian menyeluruh (termasuk input salah & edge case), mencatat hasil aktual, memperbaiki bug tersisa, dan re-test | `docs/05_testing.md` (hasil final) |
 | 14 | Present / Submit | Finalisasi seluruh dokumen & kode di repo GitHub, menyiapkan bahan presentasi | `slides.pdf` & commit final |
