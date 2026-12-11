@@ -9,7 +9,7 @@ Saat aplikasi pertama kali dijalankan dan setiap kali satu perintah selesai diek
 | `add` | Meminta nomor menu dan jumlah secara bertahap untuk ditambahkan ke keranjang | `add` |
 | `cart` | Menampilkan daftar item di keranjang, subtotal, dan total harga | `cart` |
 | `update` | Menampilkan isi keranjang, lalu meminta nomor item dan jumlah baru untuk memperbarui pesanan | `update` |
-| `remove` | Menampilkan isi keranjang, lalu meminta nomor item untuk menghapus satu item dari keranjang | `remove` |
+| `remove` | Menampilkan isi keranjang, lalu meminta nomor item dan jumlah yang ingin dihapus dari keranjang | `remove` |
 | `clear` | Meminta konfirmasi (`y/n`) untuk mengosongkan seluruh isi keranjang | `clear` |
 | `checkout` | Menampilkan ringkasan pesanan, total harga, dan konfirmasi (`y/n`) untuk menyelesaikan pesanan | `checkout` |
 | `exit` | Meminta konfirmasi (`y/n`) untuk menutup aplikasi CLI | `exit` |
