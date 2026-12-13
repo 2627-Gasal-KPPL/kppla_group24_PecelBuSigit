@@ -16,6 +16,7 @@ COMMANDS = [
 
 
 def resolve_menu_path():
+    # Memastikan agar progra dapat bekerja dari /src maupun root proyek 
     if MENU_RELATIVE_PATH.exists():
         return MENU_RELATIVE_PATH
     return Path(__file__).resolve().parent.parent / MENU_RELATIVE_PATH
